@@ -23,7 +23,7 @@ x-database-url: &database-url postgresql://coffee_ride:${POSTGRES_PASSWORD:?POST
 
 services:
   postgres:
-    image: postgres:17-alpine
+    image: postgres:19-alpine
     restart: unless-stopped
     logging: *default-logging
     environment:
